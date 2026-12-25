@@ -1,0 +1,6 @@
+_build/
+*.exe
+*.cmi
+*.cmo
+*.cmx
+*.o
